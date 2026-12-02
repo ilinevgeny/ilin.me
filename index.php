@@ -67,13 +67,6 @@
         <a href="/Evgeny_Ilin_CV_PHP_Backend_Developer.pdf" target="_blank">Download CV</a>
     </div>
 
-    <!-- SALARY (collapsed by default) -->
-    <h2 class="collapsible">Salary</h2>
-    <ul class="plain collapsible-content">
-        <li>EUR 4800 – 5500 gross</li>
-        <li class="print-hidden">USD 5000 – 5200 gross</li>
-    </ul>
-
     <!-- SKILLS -->
     <h2>Skills</h2>
     <div class="skill-group">

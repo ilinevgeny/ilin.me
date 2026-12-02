@@ -92,7 +92,7 @@ ul.bul li{margin:3px 0}
 .foot{margin-top:34px; padding-top:14px; border-top:1px solid var(--line);
     color:var(--muted); font-size:13.5px}
 
-/* collapsible sections (Salary, Languages) */
+/* collapsible sections */
 h2.collapsible{cursor:pointer; position:relative; padding-right:22px; user-select:none}
 h2.collapsible::after{content:'\002B'; position:absolute; right:0; bottom:5px; font-size:15px}
 h2.collapsible.active::after{content:'\2212'}
